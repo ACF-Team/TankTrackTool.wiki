@@ -10,7 +10,7 @@ The values used as the variable names are the netvar keys found in [this file](h
 ### Examples 
 
 ```
-#Wheel color and submaterial
+#Edit wheel color and submaterial
 
 E:tanktracktoolSetValue("wheelColor", "255 0 0 255")
 
@@ -18,4 +18,15 @@ Submat = array()
 Submat[2, string] = "sprops/sprops_grid_12x12"
 Submat[3, string] = "sprops/sprops_grid_orange_12x12"
 
-E:tanktracktoolSetValue("wheelMaterial", Submat)```
+E:tanktracktoolSetValue("wheelMaterial", Submat)
+```
+
+
+```
+# Edit an individual wheel
+
+E:tanktracktoolSetValue("whnOverride", 3, 1)
+E:tanktracktoolSetValue("whnRadius", 3, 15)
+E:tanktracktoolSetValue("whnWidth", 3, 10)
+E:tanktracktoolSetValue("whnModel", 3, "models/sprops/trans/miscwheels/wt2_road_12.mdl")
+```
